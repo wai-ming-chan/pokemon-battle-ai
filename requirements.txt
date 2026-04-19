@@ -1,0 +1,9 @@
+opencv-python
+numpy
+torch
+torchvision
+Pillow
+pyserial
+pynput
+sounddevice
+mlx-vlm
